@@ -1,0 +1,6 @@
+sensor_id,value,timestamp,threat_level
+sensor_1,45.2,2024-01-01 10:00:00,low
+sensor_2,67.8,2024-01-01 10:01:00,medium
+sensor_3,23.5,2024-01-01 10:02:00,low
+sensor_4,89.1,2024-01-01 10:03:00,high
+sensor_5,34.6,2024-01-01 10:04:00,low
